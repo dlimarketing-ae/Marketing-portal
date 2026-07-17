@@ -1,0 +1,6 @@
+{
+  "name": "Marketing Request Portal",
+  "description": "A high-end, minimal client portal for submitting and managing marketing work requests with secure admin dashboards and notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
